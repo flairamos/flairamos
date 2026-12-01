@@ -1,31 +1,31 @@
 {
-  "generated_at": "2026-11-30T09:45:07+00:00",
+  "generated_at": "2026-12-01T17:16:44+00:00",
   "data_source": "GitHub official API (REST /users/{login} + GraphQL v4)",
   "user": "flairamos",
   "followers": 4,
-  "public_repos": 30,
+  "public_repos": 32,
   "created_at": "2023-02-14T15:29:26Z",
   "github_age_years": 3.8,
-  "stars": 6,
+  "stars": 7,
   "forks": 0,
   "top_repo": {
-    "name": "go-component",
+    "name": "SailMark",
     "stars": 2
   },
   "contributions_last_year": {
-    "commits": 66,
+    "commits": 68,
     "pull_requests": 0,
     "issues": 0,
     "reviews": 0,
-    "calendar_total": 82
+    "calendar_total": 86
   },
   "streak": {
-    "current": 4,
+    "current": 1,
     "longest": 4
   },
   "weekday": [
     1,
-    6,
+    10,
     5,
     16,
     18,
@@ -35,100 +35,100 @@
   "languages": [
     {
       "name": "Go",
-      "bytes": 3957505,
-      "pct": 63.3,
-      "repos": 19,
+      "bytes": 4278458,
+      "pct": 61.98,
+      "repos": 21,
       "color": "#00ADD8"
     },
     {
       "name": "JavaScript",
       "bytes": 604688,
-      "pct": 9.67,
+      "pct": 8.76,
       "repos": 11,
       "color": "#f1e05a"
     },
     {
       "name": "Vue",
       "bytes": 457492,
-      "pct": 7.32,
+      "pct": 6.63,
       "repos": 2,
       "color": "#41b883"
     },
     {
+      "name": "TypeScript",
+      "bytes": 336288,
+      "pct": 4.87,
+      "repos": 4,
+      "color": "#3178c6"
+    },
+    {
+      "name": "Java",
+      "bytes": 319206,
+      "pct": 4.62,
+      "repos": 3,
+      "color": "#b07219"
+    },
+    {
       "name": "Svelte",
       "bytes": 272174,
-      "pct": 4.35,
+      "pct": 3.94,
       "repos": 1,
       "color": "#ff3e00"
     },
     {
-      "name": "TypeScript",
-      "bytes": 258371,
-      "pct": 4.13,
-      "repos": 3,
-      "color": "#3178c6"
-    },
-    {
       "name": "HTML",
-      "bytes": 227914,
-      "pct": 3.65,
-      "repos": 10,
+      "bytes": 241648,
+      "pct": 3.5,
+      "repos": 11,
       "color": "#e34c26"
     },
     {
       "name": "CSS",
-      "bytes": 142241,
-      "pct": 2.28,
-      "repos": 9,
+      "bytes": 162825,
+      "pct": 2.36,
+      "repos": 10,
       "color": "#663399"
     },
     {
-      "name": "Java",
-      "bytes": 119520,
-      "pct": 1.91,
-      "repos": 2,
-      "color": "#b07219"
-    },
-    {
       "name": "Shell",
-      "bytes": 82574,
-      "pct": 1.32,
-      "repos": 7,
+      "bytes": 84606,
+      "pct": 1.23,
+      "repos": 8,
       "color": "#89e051"
     },
     {
       "name": "Python",
       "bytes": 69762,
-      "pct": 1.12,
+      "pct": 1.01,
       "repos": 4,
       "color": "#3572A5"
     },
     {
       "name": "NSIS",
-      "bytes": 41123,
-      "pct": 0.66,
-      "repos": 3,
+      "bytes": 54788,
+      "pct": 0.79,
+      "repos": 4,
       "color": "#00ADD8"
     },
     {
       "name": "PowerShell",
-      "bytes": 15739,
-      "pct": 0.25,
-      "repos": 3,
+      "bytes": 16601,
+      "pct": 0.24,
+      "repos": 4,
       "color": "#012456"
     },
     {
       "name": "Objective-C",
-      "bytes": 1074,
-      "pct": 0.02,
-      "repos": 1,
+      "bytes": 2148,
+      "pct": 0.03,
+      "repos": 2,
       "color": "#438eff"
     },
     {
       "name": "Batchfile",
-      "bytes": 906,
+      "bytes": 991,
       "pct": 0.01,
-      "repos": 2,
+      "repos": 3,
       "color": "#C1F12E"
     },
     {
@@ -146,7 +146,7 @@
       "color": "#427819"
     }
   ],
-  "language_bytes_total": 6252178,
+  "language_bytes_total": 6902770,
   "private_tokens_see_public_only": "想统计私有仓库请用带 repo 权限的 PAT（见 docs/PROFILE.md）",
   "seeded_placeholder": false
 }
