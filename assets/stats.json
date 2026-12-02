@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T17:16:44+00:00",
+  "generated_at": "2026-12-02T22:38:58+00:00",
   "data_source": "GitHub official API (REST /users/{login} + GraphQL v4)",
   "user": "flairamos",
   "followers": 4,
@@ -35,22 +35,22 @@
   "languages": [
     {
       "name": "Go",
-      "bytes": 4278458,
-      "pct": 61.98,
+      "bytes": 4286137,
+      "pct": 62.02,
       "repos": 21,
       "color": "#00ADD8"
     },
     {
       "name": "JavaScript",
       "bytes": 604688,
-      "pct": 8.76,
+      "pct": 8.75,
       "repos": 11,
       "color": "#f1e05a"
     },
     {
       "name": "Vue",
       "bytes": 457492,
-      "pct": 6.63,
+      "pct": 6.62,
       "repos": 2,
       "color": "#41b883"
     },
@@ -92,7 +92,7 @@
     {
       "name": "Shell",
       "bytes": 84606,
-      "pct": 1.23,
+      "pct": 1.22,
       "repos": 8,
       "color": "#89e051"
     },
@@ -112,8 +112,8 @@
     },
     {
       "name": "PowerShell",
-      "bytes": 16601,
-      "pct": 0.24,
+      "bytes": 17316,
+      "pct": 0.25,
       "repos": 4,
       "color": "#012456"
     },
@@ -146,7 +146,7 @@
       "color": "#427819"
     }
   ],
-  "language_bytes_total": 6902770,
+  "language_bytes_total": 6911164,
   "private_tokens_see_public_only": "想统计私有仓库请用带 repo 权限的 PAT（见 docs/PROFILE.md）",
   "seeded_placeholder": false
 }
