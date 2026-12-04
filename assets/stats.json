@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-02T22:38:58+00:00",
+  "generated_at": "2026-12-04T01:57:01+00:00",
   "data_source": "GitHub official API (REST /users/{login} + GraphQL v4)",
   "user": "flairamos",
   "followers": 4,
-  "public_repos": 32,
+  "public_repos": 34,
   "created_at": "2023-02-14T15:29:26Z",
   "github_age_years": 3.8,
   "stars": 7,
@@ -13,11 +13,11 @@
     "stars": 2
   },
   "contributions_last_year": {
-    "commits": 68,
+    "commits": 74,
     "pull_requests": 0,
     "issues": 0,
     "reviews": 0,
-    "calendar_total": 86
+    "calendar_total": 94
   },
   "streak": {
     "current": 1,
@@ -27,7 +27,7 @@
     1,
     10,
     5,
-    16,
+    24,
     18,
     22,
     14
@@ -35,86 +35,93 @@
   "languages": [
     {
       "name": "Go",
-      "bytes": 4286137,
-      "pct": 62.02,
+      "bytes": 4643084,
+      "pct": 56.74,
       "repos": 21,
       "color": "#00ADD8"
     },
     {
+      "name": "C#",
+      "bytes": 743077,
+      "pct": 9.08,
+      "repos": 1,
+      "color": "#7355dd"
+    },
+    {
       "name": "JavaScript",
       "bytes": 604688,
-      "pct": 8.75,
+      "pct": 7.39,
       "repos": 11,
       "color": "#f1e05a"
     },
     {
       "name": "Vue",
       "bytes": 457492,
-      "pct": 6.62,
+      "pct": 5.59,
       "repos": 2,
       "color": "#41b883"
     },
     {
       "name": "TypeScript",
       "bytes": 336288,
-      "pct": 4.87,
+      "pct": 4.11,
       "repos": 4,
       "color": "#3178c6"
     },
     {
       "name": "Java",
       "bytes": 319206,
-      "pct": 4.62,
+      "pct": 3.9,
       "repos": 3,
       "color": "#b07219"
     },
     {
       "name": "Svelte",
       "bytes": 272174,
-      "pct": 3.94,
+      "pct": 3.33,
       "repos": 1,
       "color": "#ff3e00"
     },
     {
       "name": "HTML",
       "bytes": 241648,
-      "pct": 3.5,
+      "pct": 2.95,
       "repos": 11,
       "color": "#e34c26"
     },
     {
+      "name": "Python",
+      "bytes": 221849,
+      "pct": 2.71,
+      "repos": 5,
+      "color": "#3572A5"
+    },
+    {
       "name": "CSS",
       "bytes": 162825,
-      "pct": 2.36,
+      "pct": 1.99,
       "repos": 10,
       "color": "#663399"
     },
     {
       "name": "Shell",
       "bytes": 84606,
-      "pct": 1.22,
+      "pct": 1.03,
       "repos": 8,
       "color": "#89e051"
     },
     {
-      "name": "Python",
-      "bytes": 69762,
-      "pct": 1.01,
-      "repos": 4,
-      "color": "#3572A5"
-    },
-    {
       "name": "NSIS",
       "bytes": 54788,
-      "pct": 0.79,
+      "pct": 0.67,
       "repos": 4,
       "color": "#00ADD8"
     },
     {
       "name": "PowerShell",
-      "bytes": 17316,
-      "pct": 0.25,
-      "repos": 4,
+      "bytes": 37646,
+      "pct": 0.46,
+      "repos": 5,
       "color": "#012456"
     },
     {
@@ -146,7 +153,7 @@
       "color": "#427819"
     }
   ],
-  "language_bytes_total": 6911164,
+  "language_bytes_total": 8183605,
   "private_tokens_see_public_only": "想统计私有仓库请用带 repo 权限的 PAT（见 docs/PROFILE.md）",
   "seeded_placeholder": false
 }
