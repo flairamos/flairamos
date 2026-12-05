@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T01:57:01+00:00",
+  "generated_at": "2026-12-05T08:56:42+00:00",
   "data_source": "GitHub official API (REST /users/{login} + GraphQL v4)",
   "user": "flairamos",
   "followers": 4,
@@ -20,7 +20,7 @@
     "calendar_total": 94
   },
   "streak": {
-    "current": 1,
+    "current": 0,
     "longest": 4
   },
   "weekday": [
@@ -35,93 +35,93 @@
   "languages": [
     {
       "name": "Go",
-      "bytes": 4643084,
-      "pct": 56.74,
-      "repos": 21,
+      "bytes": 4806369,
+      "pct": 57.18,
+      "repos": 22,
       "color": "#00ADD8"
     },
     {
       "name": "C#",
-      "bytes": 743077,
-      "pct": 9.08,
+      "bytes": 767335,
+      "pct": 9.13,
       "repos": 1,
       "color": "#7355dd"
     },
     {
       "name": "JavaScript",
       "bytes": 604688,
-      "pct": 7.39,
+      "pct": 7.19,
       "repos": 11,
       "color": "#f1e05a"
     },
     {
       "name": "Vue",
       "bytes": 457492,
-      "pct": 5.59,
+      "pct": 5.44,
       "repos": 2,
       "color": "#41b883"
     },
     {
       "name": "TypeScript",
       "bytes": 336288,
-      "pct": 4.11,
+      "pct": 4.0,
       "repos": 4,
       "color": "#3178c6"
     },
     {
       "name": "Java",
       "bytes": 319206,
-      "pct": 3.9,
+      "pct": 3.8,
       "repos": 3,
       "color": "#b07219"
     },
     {
       "name": "Svelte",
       "bytes": 272174,
-      "pct": 3.33,
+      "pct": 3.24,
       "repos": 1,
       "color": "#ff3e00"
     },
     {
       "name": "HTML",
-      "bytes": 241648,
-      "pct": 2.95,
-      "repos": 11,
+      "bytes": 269740,
+      "pct": 3.21,
+      "repos": 12,
       "color": "#e34c26"
     },
     {
       "name": "Python",
-      "bytes": 221849,
-      "pct": 2.71,
+      "bytes": 223658,
+      "pct": 2.66,
       "repos": 5,
       "color": "#3572A5"
     },
     {
       "name": "CSS",
       "bytes": 162825,
-      "pct": 1.99,
+      "pct": 1.94,
       "repos": 10,
       "color": "#663399"
     },
     {
       "name": "Shell",
-      "bytes": 84606,
-      "pct": 1.03,
-      "repos": 8,
+      "bytes": 84720,
+      "pct": 1.01,
+      "repos": 9,
       "color": "#89e051"
     },
     {
       "name": "NSIS",
       "bytes": 54788,
-      "pct": 0.67,
+      "pct": 0.65,
       "repos": 4,
       "color": "#00ADD8"
     },
     {
       "name": "PowerShell",
-      "bytes": 37646,
+      "bytes": 39013,
       "pct": 0.46,
-      "repos": 5,
+      "repos": 6,
       "color": "#012456"
     },
     {
@@ -132,18 +132,25 @@
       "color": "#438eff"
     },
     {
+      "name": "Inno Setup",
+      "bytes": 1808,
+      "pct": 0.02,
+      "repos": 1,
+      "color": "#264b99"
+    },
+    {
+      "name": "Dockerfile",
+      "bytes": 1465,
+      "pct": 0.02,
+      "repos": 2,
+      "color": "#384d54"
+    },
+    {
       "name": "Batchfile",
       "bytes": 991,
       "pct": 0.01,
       "repos": 3,
       "color": "#C1F12E"
-    },
-    {
-      "name": "Dockerfile",
-      "bytes": 804,
-      "pct": 0.01,
-      "repos": 1,
-      "color": "#384d54"
     },
     {
       "name": "Makefile",
@@ -153,7 +160,7 @@
       "color": "#427819"
     }
   ],
-  "language_bytes_total": 8183605,
+  "language_bytes_total": 8404999,
   "private_tokens_see_public_only": "想统计私有仓库请用带 repo 权限的 PAT（见 docs/PROFILE.md）",
   "seeded_placeholder": false
 }
