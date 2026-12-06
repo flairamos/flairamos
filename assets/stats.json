@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T08:56:42+00:00",
+  "generated_at": "2026-12-06T08:45:20+00:00",
   "data_source": "GitHub official API (REST /users/{login} + GraphQL v4)",
   "user": "flairamos",
   "followers": 4,
@@ -13,14 +13,14 @@
     "stars": 2
   },
   "contributions_last_year": {
-    "commits": 74,
+    "commits": 75,
     "pull_requests": 0,
     "issues": 0,
     "reviews": 0,
-    "calendar_total": 94
+    "calendar_total": 95
   },
   "streak": {
-    "current": 0,
+    "current": 1,
     "longest": 4
   },
   "weekday": [
@@ -30,7 +30,7 @@
     24,
     18,
     22,
-    14
+    15
   ],
   "languages": [
     {
@@ -49,8 +49,8 @@
     },
     {
       "name": "JavaScript",
-      "bytes": 604688,
-      "pct": 7.19,
+      "bytes": 605363,
+      "pct": 7.2,
       "repos": 11,
       "color": "#f1e05a"
     },
@@ -160,7 +160,7 @@
       "color": "#427819"
     }
   ],
-  "language_bytes_total": 8404999,
+  "language_bytes_total": 8405674,
   "private_tokens_see_public_only": "想统计私有仓库请用带 repo 权限的 PAT（见 docs/PROFILE.md）",
   "seeded_placeholder": false
 }
