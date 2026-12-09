@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T11:48:13+00:00",
+  "generated_at": "2026-12-09T12:38:05+00:00",
   "data_source": "GitHub official API (REST /users/{login} + GraphQL v4)",
   "user": "flairamos",
   "followers": 4,
@@ -36,62 +36,62 @@
     {
       "name": "Go",
       "bytes": 4806369,
-      "pct": 57.18,
+      "pct": 56.94,
       "repos": 22,
       "color": "#00ADD8"
     },
     {
       "name": "C#",
-      "bytes": 767335,
-      "pct": 9.13,
+      "bytes": 800609,
+      "pct": 9.48,
       "repos": 1,
       "color": "#7355dd"
     },
     {
       "name": "JavaScript",
       "bytes": 605363,
-      "pct": 7.2,
+      "pct": 7.17,
       "repos": 11,
       "color": "#f1e05a"
     },
     {
       "name": "Vue",
       "bytes": 457492,
-      "pct": 5.44,
+      "pct": 5.42,
       "repos": 2,
       "color": "#41b883"
     },
     {
       "name": "TypeScript",
       "bytes": 336288,
-      "pct": 4.0,
+      "pct": 3.98,
       "repos": 4,
       "color": "#3178c6"
     },
     {
       "name": "Java",
       "bytes": 319206,
-      "pct": 3.8,
+      "pct": 3.78,
       "repos": 3,
       "color": "#b07219"
     },
     {
       "name": "Svelte",
       "bytes": 272174,
-      "pct": 3.24,
+      "pct": 3.22,
       "repos": 1,
       "color": "#ff3e00"
     },
     {
       "name": "HTML",
       "bytes": 269740,
-      "pct": 3.21,
+      "pct": 3.2,
       "repos": 12,
       "color": "#e34c26"
     },
     {
       "name": "Python",
-      "bytes": 223658,
+      "bytes": 224887,
       "pct": 2.66,
       "repos": 5,
       "color": "#3572A5"
@@ -99,14 +99,14 @@
     {
       "name": "CSS",
       "bytes": 162825,
-      "pct": 1.94,
+      "pct": 1.93,
       "repos": 10,
       "color": "#663399"
     },
     {
       "name": "Shell",
       "bytes": 84720,
-      "pct": 1.01,
+      "pct": 1.0,
       "repos": 9,
       "color": "#89e051"
     },
@@ -119,8 +119,8 @@
     },
     {
       "name": "PowerShell",
-      "bytes": 39013,
-      "pct": 0.46,
+      "bytes": 39792,
+      "pct": 0.47,
       "repos": 6,
       "color": "#012456"
     },
@@ -160,7 +160,7 @@
       "color": "#427819"
     }
   ],
-  "language_bytes_total": 8405674,
+  "language_bytes_total": 8440956,
   "private_tokens_see_public_only": "想统计私有仓库请用带 repo 权限的 PAT（见 docs/PROFILE.md）",
   "seeded_placeholder": false
 }
