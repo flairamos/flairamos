@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T12:15:56+00:00",
+  "generated_at": "2026-12-17T07:07:04+00:00",
   "data_source": "GitHub official API (REST /users/{login} + GraphQL v4)",
   "user": "flairamos",
   "followers": 3,
@@ -7,7 +7,7 @@
   "created_at": "2023-02-14T15:29:26Z",
   "github_age_years": 3.8,
   "stars": 7,
-  "forks": 0,
+  "forks": 1,
   "top_repo": {
     "name": "SailMark",
     "stars": 2
@@ -36,70 +36,70 @@
     {
       "name": "Go",
       "bytes": 4806369,
-      "pct": 56.94,
+      "pct": 56.53,
       "repos": 22,
       "color": "#00ADD8"
     },
     {
       "name": "C#",
       "bytes": 800609,
-      "pct": 9.48,
+      "pct": 9.42,
       "repos": 1,
       "color": "#7355dd"
     },
     {
       "name": "JavaScript",
-      "bytes": 605363,
-      "pct": 7.17,
+      "bytes": 665817,
+      "pct": 7.83,
       "repos": 11,
       "color": "#f1e05a"
     },
     {
       "name": "Vue",
       "bytes": 457492,
-      "pct": 5.42,
+      "pct": 5.38,
       "repos": 2,
       "color": "#41b883"
     },
     {
       "name": "TypeScript",
       "bytes": 336288,
-      "pct": 3.98,
+      "pct": 3.96,
       "repos": 4,
       "color": "#3178c6"
     },
     {
       "name": "Java",
       "bytes": 319206,
-      "pct": 3.78,
+      "pct": 3.75,
       "repos": 3,
       "color": "#b07219"
     },
     {
       "name": "Svelte",
       "bytes": 272174,
-      "pct": 3.22,
+      "pct": 3.2,
       "repos": 1,
       "color": "#ff3e00"
     },
     {
       "name": "HTML",
-      "bytes": 269740,
-      "pct": 3.2,
+      "bytes": 270986,
+      "pct": 3.19,
       "repos": 12,
       "color": "#e34c26"
     },
     {
       "name": "Python",
       "bytes": 224887,
-      "pct": 2.66,
+      "pct": 2.64,
       "repos": 5,
       "color": "#3572A5"
     },
     {
       "name": "CSS",
-      "bytes": 162825,
-      "pct": 1.93,
+      "bytes": 162965,
+      "pct": 1.92,
       "repos": 10,
       "color": "#663399"
     },
@@ -113,7 +113,7 @@
     {
       "name": "NSIS",
       "bytes": 54788,
-      "pct": 0.65,
+      "pct": 0.64,
       "repos": 4,
       "color": "#00ADD8"
     },
@@ -160,7 +160,7 @@
       "color": "#427819"
     }
   ],
-  "language_bytes_total": 8440956,
+  "language_bytes_total": 8502796,
   "private_tokens_see_public_only": "想统计私有仓库请用带 repo 权限的 PAT（见 docs/PROFILE.md）",
   "seeded_placeholder": false
 }
